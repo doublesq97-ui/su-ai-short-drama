@@ -167,6 +167,16 @@ AI 辅助内容的权利状态取决于司法辖区、具体的人类创作贡�
 - 示例使用虚构、通用的人名和项目，不暴露未公开作品。
 - 保持 `SKILL.md` 简洁，把详细资料放入按需加载的 `references/`。
 
+---
+
+> ### 继续探索 Su 的开源项目
+>
+> 短剧生产之外，网页展示、动效表达、图卡视频和 AI 协作也有独立的开源项目。
+>
+> **[查看 Su 的其他开源项目 →](https://github.com/doublesq97-ui/su-mit-index)**
+
+---
+
 ## 作者与许可
 
 Created and released by **Su X @Sukiea1008 / doublesq**.
