@@ -28,7 +28,14 @@
 
 ## 剧本生成器
 
-本套装同时包含两个独立的可视化剧本生成器，不依赖网络，双击 HTML 即可打开：
+本套装同时包含两个独立的可视化剧本生成器，可直接在线打开，也可下载 HTML 后离线使用。
+
+**[在线使用男女频生成器 →](https://doublesq97-ui.github.io/su-ai-short-drama/)**
+
+- [在线女频版](https://doublesq97-ui.github.io/su-ai-short-drama/tools/script-generators/女频版剧本生成器.html)
+- [在线男频版](https://doublesq97-ui.github.io/su-ai-short-drama/tools/script-generators/男频版剧本生成器.html)
+
+HTML 源文件：
 
 - [女频版剧本生成器](tools/script-generators/女频版剧本生成器.html)：言情、甜宠、重生、宅斗、事业逆袭等配置。
 - [男频版剧本生成器](tools/script-generators/男频版剧本生成器.html)：逆袭、打脸、修仙、战神、神医、权谋等配置。
